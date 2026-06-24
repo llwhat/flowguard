@@ -1,0 +1,2 @@
+# Matches exact domain or subdomain suffix.
+google.com

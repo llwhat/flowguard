@@ -1,0 +1,3 @@
+# Treat this as your local ICP备案 allowlist.
+# When --no-icp is not set and this file is non-empty, domains outside this list are blocked.
+baidu.com
